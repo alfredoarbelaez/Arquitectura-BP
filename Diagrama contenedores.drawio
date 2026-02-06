@@ -1,0 +1,402 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.7">
+  <diagram name="Página-1" id="TvaSqjWd_cUwUKNrf0sO">
+    <mxGraphModel dx="1880" dy="536" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4zXcm0R739EpqO3soLNZ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;" value="" vertex="1">
+          <mxGeometry height="882" width="1200" x="-172" y="177" as="geometry" />
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;" value="BFF&lt;div&gt;&lt;br&gt;&lt;div&gt;Orquesta llamadas a servicios internos para construir respuestas optimizadas por canal (SPA/móvil)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="85" width="195" x="300" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="Sistema Core&lt;div&gt;&lt;br&gt;&lt;div&gt;Plataforma Core que contiene información básica de cliente, productos y movimientos. Fuente principal operativa para datos base y validaciones/operaciones bancarias.)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="1193" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="Sistema Independiente&lt;div&gt;&lt;br&gt;&lt;div&gt;Sistema independiente que complementa la información del cliente cuando se requiere mayor detalle&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="210" x="1153" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#36393d;" value="Aplicación SPA&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Permite consultas y operaciones bancarias. Autentica vía OAuth2/OIDC y consume APIs a través del API Gateway.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="91" width="200" x="-400" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#36393d;" value="Aplicación móvil&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Incluye flujo de onboarding (alta) con verificación biométrica/facial. Autentica vía OAuth2/OIDC y consume APIs a través del API Gateway.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="210" x="1060" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Proveedor de Notificaciones1&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;Envía notificaciones por correo electronico&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="220" x="-450" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-63" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Li6qfbK1L0J6l_tm-sbQ-5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="398.17" y="423" as="sourcePoint" />
+            <mxPoint x="398.17" y="518" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-84" connectable="0" parent="Li6qfbK1L0J6l_tm-sbQ-63" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST – Enruta requests autorizados" vertex="1">
+          <mxGeometry relative="1" x="-0.1248" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="API Gateway&lt;div&gt;&lt;br&gt;&lt;div&gt;Enruta solicitudes, aplica controles de seguridad (WAF/rate limiting) y valida tokens (JWT mediante JWKS o introspección) antes de permitir acceso al backend.&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="74" width="335" x="233" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-72" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Li6qfbK1L0J6l_tm-sbQ-49" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-153" y="169.9999999999999" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-76" connectable="0" parent="Li6qfbK1L0J6l_tm-sbQ-72" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Login" vertex="1">
+          <mxGeometry relative="1" x="0.3595" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-74" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.011;entryY=0.6;entryDx=0;entryDy=0;entryPerimeter=0;" target="Li6qfbK1L0J6l_tm-sbQ-49" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="200" />
+            </Array>
+            <mxPoint x="391" y="280" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-75" connectable="0" parent="Li6qfbK1L0J6l_tm-sbQ-74" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Login&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1803" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Servicio/Producto corporativo de autenticación y autorización basado en OAuth2/OIDC con MFA&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Emite tokens para acceso a los canales digitales y expone mecanismos de validación (JWKS/introspección)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="350" x="220" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-53" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-26" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.133;exitY=1.02;exitDx=0;exitDy=0;exitPerimeter=0;" target="Li6qfbK1L0J6l_tm-sbQ-47" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1081" y="341" />
+            </Array>
+            <mxPoint x="1081" y="232" as="sourcePoint" />
+            <mxPoint x="987" y="398" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-61" connectable="0" parent="Li6qfbK1L0J6l_tm-sbQ-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST – Requests con token (Bearer JWT)" vertex="1">
+          <mxGeometry relative="1" x="-0.5626" as="geometry">
+            <mxPoint x="27" y="-51" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-54" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-25" style="endArrow=classic;html=1;rounded=0;exitX=0.382;exitY=1.045;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Li6qfbK1L0J6l_tm-sbQ-47" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="-320" y="350" />
+            </Array>
+            <mxPoint x="-253" y="360" as="sourcePoint" />
+            <mxPoint x="-174" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-60" connectable="0" parent="Li6qfbK1L0J6l_tm-sbQ-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST – Requests con token (Bearer JWT)" vertex="1">
+          <mxGeometry relative="1" x="-0.553" y="2" as="geometry">
+            <mxPoint x="-31" y="-49" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-77" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-47" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="Li6qfbK1L0J6l_tm-sbQ-49" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="295" />
+            </Array>
+            <mxPoint x="400" y="373" as="sourcePoint" />
+            <mxPoint x="550" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Li6qfbK1L0J6l_tm-sbQ-78" connectable="0" parent="Li6qfbK1L0J6l_tm-sbQ-77" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Valida token&lt;div&gt;JWKS / introspección&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.6231" y="-1" as="geometry">
+            <mxPoint x="-2" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4zXcm0R739EpqO3soLNZ-8" parent="1" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;rounded=1;" value="Servicio de perfil digital&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;Consume la Plataforma Core como fuente principal. Puede apoyarse en cache/perfil digital para clientes frecuentes.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="102" width="200" x="770" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="4zXcm0R739EpqO3soLNZ-10" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffff88;strokeColor=#36393d;" value="DB&amp;nbsp;&lt;div&gt;Perfiles Digitales&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Base de datos transaccional&lt;/div&gt;&lt;div&gt;que independiza la informacion general del cliente con la información digital&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="260" x="730" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="4zXcm0R739EpqO3soLNZ-18" parent="1" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;rounded=1;" value="Servicio de transferencias y pagos&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Ejecuta validaciones, registra operación, persiste estado transaccional y coordina notificaciones y auditoría&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="200" x="-21" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="4zXcm0R739EpqO3soLNZ-22" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffff88;strokeColor=#36393d;" value="DB Transferencias y Pagos&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Base de datos transaccional para operaciones de transferencias y pagos&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="260" x="-130" y="800.5" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-2" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="CzgYAPnwBw_eLxu-G3Uu-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-68" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Persistencia de auditoría&lt;div&gt;(append-only)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0522" y="5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4zXcm0R739EpqO3soLNZ-24" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rounded=1;" value="Servicio de Auditoria&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Servicio centralizado de auditoría para acciones relevantes de los servicios&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="180" x="330" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffff88;strokeColor=#36393d;" value="DB Auditoria&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Base de datos transaccional que registra toda la información de los procesos de los servicios&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="242.75" x="300" y="935" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-6" parent="1" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;rounded=1;" value="Servicio de movimientos&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Recupera y presenta movimientos al cliente. Puede consultar una réplica/lectura&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="220" x="630" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-11" edge="1" parent="1" source="CzgYAPnwBw_eLxu-G3Uu-6" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Li6qfbK1L0J6l_tm-sbQ-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="560" as="sourcePoint" />
+            <mxPoint x="500" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-75" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Consulta detalle&lt;/div&gt;&lt;div&gt;(cuando aplique)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0724" y="-3" as="geometry">
+            <mxPoint x="-6" y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-31" edge="1" parent="1" source="CzgYAPnwBw_eLxu-G3Uu-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="CzgYAPnwBw_eLxu-G3Uu-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-70" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Verificación biométrica/KYC&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5021" as="geometry">
+            <mxPoint x="-35" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-33" edge="1" parent="1" source="CzgYAPnwBw_eLxu-G3Uu-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="CzgYAPnwBw_eLxu-G3Uu-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Servicio de Onboarding&lt;div&gt;Alta de clientes&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Gestiona el alta/onboarding de nuevos clientes desde la app móvil&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="210" x="-120" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Servicio de&lt;div&gt;Biometria&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Servicio externo especializado que realiza verificación biométrica/facial para el onboarding y validación de identidad&lt;/div&gt;" vertex="1">
+          <mxGeometry height="89" width="260" x="-559" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-28" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-5" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;dashed=1;" target="4zXcm0R739EpqO3soLNZ-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620" y="600" as="sourcePoint" />
+            <mxPoint x="670" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-73" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Consulta/actualiza perfil digital&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0066" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Servicio de Notificaciones" vertex="1">
+          <mxGeometry height="60" width="120" x="-75" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-30" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-5" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;dashed=1;" target="CzgYAPnwBw_eLxu-G3Uu-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="570" y="640" as="sourcePoint" />
+            <mxPoint x="620" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-60" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST – Orquesta alta de cliente" vertex="1">
+          <mxGeometry relative="1" x="-0.105" y="-2" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-38" edge="1" parent="1" source="CzgYAPnwBw_eLxu-G3Uu-29" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;dashed=1;" target="Li6qfbK1L0J6l_tm-sbQ-37" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="580" as="sourcePoint" />
+            <mxPoint x="300" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-71" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Envío Email&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1252" y="-3" as="geometry">
+            <mxPoint x="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" value="Proveedor de Notificaciones 2&lt;div&gt;&lt;br&gt;&lt;div&gt;Envía notificaciones por SMS y/o Push&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="220" x="-450" y="678" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-40" edge="1" parent="1" source="CzgYAPnwBw_eLxu-G3Uu-29" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;dashed=1;" target="CzgYAPnwBw_eLxu-G3Uu-39" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="580" as="sourcePoint" />
+            <mxPoint x="300" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-69" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Envío SMS/Push&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3487" y="3" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-41" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-18" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;dashed=1;" target="4zXcm0R739EpqO3soLNZ-22" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="590" as="sourcePoint" />
+            <mxPoint x="270" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-77" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Persistencia transaccional" vertex="1">
+          <mxGeometry relative="1" x="0.0562" y="2" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-42" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-8" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;" target="4zXcm0R739EpqO3soLNZ-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="590" as="sourcePoint" />
+            <mxPoint x="270" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-58" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Persistencia de&amp;nbsp;&lt;div&gt;informacion de perfil&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.68" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-44" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-5" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;dashed=1;" target="CzgYAPnwBw_eLxu-G3Uu-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="450" y="560" as="sourcePoint" />
+            <mxPoint x="500" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-78" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;&amp;nbsp;Consulta movimientos&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5281" y="3" as="geometry">
+            <mxPoint x="5" y="8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-45" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-8" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;dashed=1;" target="Li6qfbK1L0J6l_tm-sbQ-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="450" y="560" as="sourcePoint" />
+            <mxPoint x="500" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-74" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-45" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Consulta datos base del cliente&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5152" y="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-46" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-8" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;" target="4zXcm0R739EpqO3soLNZ-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="550" as="sourcePoint" />
+            <mxPoint x="430" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-64" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Registra cambios de perfil&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2321" y="-4" as="geometry">
+            <mxPoint x="21" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-47" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-18" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="4zXcm0R739EpqO3soLNZ-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="550" as="sourcePoint" />
+            <mxPoint x="430" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-66" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Registra evento&lt;/div&gt;&lt;div&gt;transaccional&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0682" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-49" edge="1" parent="1" source="Li6qfbK1L0J6l_tm-sbQ-5" style="endArrow=classic;html=1;rounded=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;dashed=1;" target="4zXcm0R739EpqO3soLNZ-18" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="610" as="sourcePoint" />
+            <mxPoint x="300" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-65" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Ejecuta transferencia/pago&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1999" y="-2" as="geometry">
+            <mxPoint x="1" y="8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-50" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-18" style="endArrow=classic;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;dashed=1;" target="CzgYAPnwBw_eLxu-G3Uu-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="650" as="sourcePoint" />
+            <mxPoint x="430" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-76" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-50" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Solicita notificación&lt;/div&gt;&lt;div&gt;(confirmación/alerta)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2217" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-52" edge="1" parent="1" source="CzgYAPnwBw_eLxu-G3Uu-6" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="4zXcm0R739EpqO3soLNZ-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="650" as="sourcePoint" />
+            <mxPoint x="430" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-85" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-52" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Registra evento&lt;/div&gt;&lt;div&gt;de consulta&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1351" y="-3" as="geometry">
+            <mxPoint x="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-53" edge="1" parent="1" source="CzgYAPnwBw_eLxu-G3Uu-16" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="4zXcm0R739EpqO3soLNZ-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="650" as="sourcePoint" />
+            <mxPoint x="430" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-63" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&amp;nbsp;&lt;div&gt;Registra evento de onboarding&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.2808" y="1" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-54" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-18" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="Li6qfbK1L0J6l_tm-sbQ-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="650" as="sourcePoint" />
+            <mxPoint x="430" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-67" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-54" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;&amp;nbsp;Operación/validación bancaria&lt;/div&gt;&lt;div&gt;(transaccional)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.375" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-55" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffff88;strokeColor=#36393d;" value="DB&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Movimientos&lt;/span&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Base de datos/almacén de lectura para consulta de movimientos, replica de la DB transferencias y pagos&lt;/div&gt;" vertex="1">
+          <mxGeometry height="111" width="220" x="500" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-56" edge="1" parent="1" source="CzgYAPnwBw_eLxu-G3Uu-6" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;" target="CzgYAPnwBw_eLxu-G3Uu-55" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="790" as="sourcePoint" />
+            <mxPoint x="600" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-79" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-56" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Consulta (read only)" vertex="1">
+          <mxGeometry relative="1" x="-0.2926" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-57" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-22" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" target="CzgYAPnwBw_eLxu-G3Uu-55" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="720" as="sourcePoint" />
+            <mxPoint x="440" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-59" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Replicación / Read-only replica" vertex="1">
+          <mxGeometry relative="1" x="-0.1441" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-80" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Caché&lt;div&gt;Se almacena informacion de clientes frecuentes para agilizar las consultas&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="150" x="870" y="796" as="geometry" />
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-81" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-8" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;curved=0;dashed=1;" target="CzgYAPnwBw_eLxu-G3Uu-80" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="670" y="730" as="sourcePoint" />
+            <mxPoint x="720" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-82" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-81" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Acceso a caché&lt;div&gt;de clientes frecuentes&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.4714" y="2" as="geometry">
+            <mxPoint x="11" y="123" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-87" edge="1" parent="1" source="4zXcm0R739EpqO3soLNZ-8" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="Li6qfbK1L0J6l_tm-sbQ-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="640" y="620" as="sourcePoint" />
+            <mxPoint x="690" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-88" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-87" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Consulta/enriquecimiento&lt;/div&gt;&lt;div&gt;(cuando aplique)&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.114" as="geometry">
+            <mxPoint x="19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-89" edge="1" parent="1" source="CzgYAPnwBw_eLxu-G3Uu-29" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="4zXcm0R739EpqO3soLNZ-24" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="310" y="580" as="sourcePoint" />
+            <mxPoint x="360" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CzgYAPnwBw_eLxu-G3Uu-90" connectable="0" parent="CzgYAPnwBw_eLxu-G3Uu-89" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="HTTPS/REST&lt;div&gt;Registra envío&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.5405" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
